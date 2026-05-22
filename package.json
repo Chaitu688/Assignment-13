@@ -1,0 +1,20 @@
+{
+  "name": "assignment-13",
+  "version": "1.0.0",
+  "description": "Assignment 13 - MongoDB and MySQL connectivity with CRUD on MySQL",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.14"
+  }
+}
